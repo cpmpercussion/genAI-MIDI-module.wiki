@@ -17,6 +17,8 @@ name = ""
 [interaction]
 mode = "callresponse" # Can be: "callresponse", "polyphony", "battle", "useronly"
 threshold = 0.1 # number of seconds before switching in call-response mode
+input_thru = false
+
 
 # Model configuration
 [model]
