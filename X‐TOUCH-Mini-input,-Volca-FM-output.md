@@ -29,7 +29,7 @@ timescale = 1
 # MIDI Mapping
 [midi]
 in_device = "X-TOUCH"
-out_device = "USB2.0-MIDI"
+out_device = "Studio 1824c"
 input = [ # XTOUCH-MINI knobs
   ["control_change", 11, 1], # XTOUCH-MINI knob controller 1
   ["control_change", 11, 2], # XTOUCH-MINI knob controller 2
